@@ -1,0 +1,31 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left Card: Experience -->
+  <rect x="0.75" y="0.75" width="438.5" height="218.5" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.5" />
+  <text x="24" y="34" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.08em">EXPERIENCE</text>
+
+  <circle cx="28" cy="68" r="3.5" fill="#22c55e" />
+  <text x="42" y="72" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="600">AIML Developer · Om Logistics</text>
+  <text x="42" y="90" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Jun 2026 — Present · Delhi, India</text>
+
+  <circle cx="28" cy="122" r="3.5" fill="#52525b" />
+  <text x="42" y="126" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="600">AIML Engineer · BlueOnNix</text>
+  <text x="42" y="144" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Oct 2024 — Jun 2026 · Remote (US)</text>
+
+  <circle cx="28" cy="176" r="3.5" fill="#52525b" />
+  <text x="42" y="180" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="600">Founder · Pixelpark Media</text>
+  <text x="42" y="198" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Oct 2022 — Jan 2026 · Kolkata, India</text>
+
+  <!-- Right Card: Latest Writings -->
+  <rect x="460.75" y="0.75" width="438.5" height="218.5" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.5" />
+  <text x="484" y="34" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.08em">LATEST WRITINGS</text>
+  <text x="876" y="34" text-anchor="end" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">souravkumardas.com/blog -&gt;</text>
+
+  <text x="484" y="72" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">Beyond Chatbots: Agentic AI</text>
+  <text x="484" y="90" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">How Agentic AI is shaping intelligent systems</text>
+
+  <text x="484" y="126" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">The Rise of Agentic RAG</text>
+  <text x="484" y="144" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">AI systems that retrieve, reason, and act</text>
+
+  <text x="484" y="180" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">SLMs vs. LLMs</text>
+  <text x="484" y="198" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Is smaller AI the next big thing?</text>
+</svg>
