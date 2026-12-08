@@ -9,7 +9,20 @@
       0%, 100% { opacity: 1; }
       50% { opacity: 0.35; }
     }
+    @keyframes catPatrol {
+      0% { transform: translate(840px, 224px) scaleX(1); }
+      46% { transform: translate(420px, 224px) scaleX(1); }
+      50% { transform: translate(420px, 224px) scaleX(-1); }
+      96% { transform: translate(840px, 224px) scaleX(-1); }
+      100% { transform: translate(840px, 224px) scaleX(1); }
+    }
+    @keyframes catBounce {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+    }
     .status-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+    .cat-mover { animation: catPatrol 14s linear infinite; }
+    .cat-body { animation: catBounce 0.36s steps(2, end) infinite; }
   </style>
 
   <rect width="900" height="270" rx="16" fill="#fafafa" />
@@ -53,21 +66,23 @@
     <rect x="648" y="186" width="90" height="24" rx="6" fill="#ffffff" stroke="#e4e4e7" /><text x="693" y="202" text-anchor="middle">PostgreSQL</text>
   </g>
 
-  <!-- Motto + Pixel Cat -->
+  <!-- Motto + Walking Pixel Cat -->
   <text x="36" y="242" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-style="italic">
     "A quiet mind, a restless ambition."
   </text>
-  <g transform="translate(840, 224)" fill="#52525b">
-    <rect x="2" y="0" width="2" height="2" />
-    <rect x="10" y="0" width="2" height="2" />
-    <rect x="2" y="2" width="10" height="2" />
-    <rect x="0" y="4" width="14" height="4" />
-    <rect x="4" y="5" width="2" height="1" fill="#fafafa" />
-    <rect x="8" y="5" width="2" height="1" fill="#fafafa" />
-    <rect x="2" y="8" width="10" height="6" />
-    <rect x="12" y="10" width="4" height="2" />
-    <rect x="14" y="8" width="2" height="2" />
-    <rect x="2" y="14" width="3" height="2" />
-    <rect x="9" y="14" width="3" height="2" />
+  <g class="cat-mover">
+    <g class="cat-body" fill="#27272a">
+      <rect x="2" y="0" width="2" height="2" />
+      <rect x="10" y="0" width="2" height="2" />
+      <rect x="2" y="2" width="10" height="2" />
+      <rect x="0" y="4" width="14" height="4" />
+      <rect x="4" y="5" width="2" height="1" fill="#fafafa" />
+      <rect x="8" y="5" width="2" height="1" fill="#fafafa" />
+      <rect x="2" y="8" width="10" height="6" />
+      <rect x="12" y="10" width="4" height="2" />
+      <rect x="14" y="8" width="2" height="2" />
+      <rect x="2" y="14" width="3" height="2" />
+      <rect x="9" y="14" width="3" height="2" />
+    </g>
   </g>
 </svg>
